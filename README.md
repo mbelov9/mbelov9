@@ -55,7 +55,7 @@ I'm **Maksim Belov**, a software developer interested in building practical digi
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mbelov9&bg_color=0d1117&color=67e8f9&line=6366f1&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mbelov9&theme=tokyonight" width="100%" alt="GitHub contribution and profile summary" />
 </div>
 
 ## 🤝 Let's connect
