@@ -61,6 +61,7 @@ I'm **Maksim Belov**, a software developer interested in building practical digi
 ## 🤝 Let's connect
 
 <div align="center">
+  <a href="mailto:mbelov9.dev@gmail.com"><img src="https://img.shields.io/badge/Email-mbelov9.dev%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Maksim" /></a>
   <a href="https://github.com/mbelov9"><img src="https://img.shields.io/badge/GitHub-mbelov9-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
 </div>
 
